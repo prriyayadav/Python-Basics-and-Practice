@@ -1,21 +1,6 @@
-# 🐍 Python Basics
+# Python Basics
 
-Beginner-friendly Python notes covering syntax, variables, data types, input/output, type conversion, and simple arithmetic programs.
----
-
-##  Table of Contents
-
-| # | Topic | # | Topic |
-|---|-------|---|-------|
-| 1 | [What is Python?](#1-what-is-python) | 8 | [Type Conversion](#8-type-conversion) |
-| 2 | [Python Syntax](#2-python-syntax) | 9 | [Arithmetic Operators](#9-basic-arithmetic-operators) |
-| 3 | [Comments](#3-comments) | 10 | [Program: Add Two Numbers](#10-basic-program-add-two-numbers) |
-| 4 | [Variables](#4-variables) | 11 | [Program: Swap Two Variables](#11-basic-program-swap-two-variables) |
-| 5 | [Data Types](#5-data-types) | 12 | [Program: Square of a Number](#12-basic-program-calculate-the-square) |
-| 6 | [The `print()` Function](#6-the-print-function) | 13 | [Program: Celsius to Fahrenheit](#13-basic-program-convert-celsius-to-fahrenheit) |
-| 7 | [The `input()` Function](#7-the-input-function) | 14 | [Program: Area of a Rectangle](#14-basic-program-calculate-area-of-a-rectangle) |
-
- [Practice Questions](#-practice-questions)
+Beginner-friendly Python notes covering syntax, variables, data types, input/output, type conversion, arithmetic operators, and basic programs.
 
 ---
 
@@ -35,8 +20,6 @@ print("Hello, World!")
 Hello, World!
 ```
 
----
-
 ## 2. Python Syntax
 
 **Definition:** Syntax refers to the rules used to write valid Python code.
@@ -54,9 +37,7 @@ if 10 > 5:
 10 is greater
 ```
 
-> ** Key Point:** Python uses indentation (spaces at the beginning of a line) to define code blocks.
-
----
+**Note:** Python uses indentation (spaces at the beginning of a line) to define code blocks.
 
 ## 3. Comments
 
@@ -80,8 +61,6 @@ print("Welcome to Python")
 ```text
 Welcome to Python
 ```
-
----
 
 ## 4. Variables
 
@@ -110,18 +89,18 @@ Priya
 19
 ```
 
----
-
 ## 5. Data Types
 
 **Definition:** Data types specify the kind of value a variable holds.
 
-| Data Type | Description | Example |
-|-----------|-------------|---------|
+**Common built-in data types:**
+
+| Data Type | Meaning | Example |
+|---|---|---|
 | `int` | Integer numbers | `19` |
 | `float` | Decimal numbers | `5.0` |
-| `str` | Text | `"Priya"` |
-| `bool` | Boolean values | `True` / `False` |
+| `str` | Text | `"Python"` |
+| `bool` | Boolean values | `True`, `False` |
 
 **Example:**
 
@@ -145,8 +124,6 @@ print(type(is_student))
 <class 'str'>
 <class 'bool'>
 ```
-
----
 
 ## 6. The `print()` Function
 
@@ -174,11 +151,9 @@ Python
 8
 ```
 
----
-
 ## 7. The `input()` Function
 
-**Definition:** The `input()` function accepts information entered by the user. By default, it returns a **string**.
+**Definition:** The `input()` function accepts information entered by the user. By default, it returns a string (`str`).
 
 **Syntax:**
 
@@ -200,13 +175,11 @@ Enter your name: Priya
 Hello Priya
 ```
 
----
-
 ## 8. Type Conversion
 
 **Definition:** Type conversion means converting a value from one data type to another.
 
-Common functions: `int()`, `float()`, `str()`.
+**Common functions:** `int()`, `float()`, `str()`
 
 **Example:**
 
@@ -223,14 +196,12 @@ print(converted_number + 5)
 30
 ```
 
----
-
 ## 9. Basic Arithmetic Operators
 
 **Definition:** Arithmetic operators perform mathematical calculations.
 
 | Operator | Meaning | Example |
-|----------|---------|---------|
+|---|---|---|
 | `+` | Addition | `5 + 2` |
 | `-` | Subtraction | `5 - 2` |
 | `*` | Multiplication | `5 * 2` |
@@ -266,8 +237,6 @@ print(a ** b)
 1000
 ```
 
----
-
 ## 10. Basic Program: Add Two Numbers
 
 **Definition:** A program can use variables and arithmetic operators to perform calculations.
@@ -287,8 +256,6 @@ print("Sum:", total)
 ```text
 Sum: 30
 ```
-
----
 
 ## 11. Basic Program: Swap Two Variables
 
@@ -313,8 +280,6 @@ a = 10
 b = 5
 ```
 
----
-
 ## 12. Basic Program: Calculate the Square
 
 **Definition:** The square of a number is the number multiplied by itself.
@@ -334,13 +299,13 @@ print("Square:", square)
 Square: 36
 ```
 
----
-
 ## 13. Basic Program: Convert Celsius to Fahrenheit
 
 **Definition:** Temperature conversion changes a temperature from one measurement scale to another.
 
-**Formula:** `Fahrenheit = (Celsius × 9/5) + 32`
+**Formula:**
+
+Fahrenheit = (Celsius × 9/5) + 32
 
 **Code:**
 
@@ -357,13 +322,13 @@ print("Fahrenheit:", fahrenheit)
 Fahrenheit: 77.0
 ```
 
----
-
 ## 14. Basic Program: Calculate Area of a Rectangle
 
 **Definition:** The area of a rectangle is calculated by multiplying its length by its width.
 
-**Formula:** `Area = Length × Width`
+**Formula:**
+
+Area = Length × Width
 
 **Code:**
 
@@ -381,9 +346,9 @@ print("Area:", area)
 Area: 50
 ```
 
----
-
 ## Practice Questions
+
+Try solving these questions yourself before checking other solutions.
 
 1. Print your name, age, and favourite programming language.
 2. Create two variables and calculate their sum, difference, and product.
@@ -395,3 +360,4 @@ Area: 50
 8. Calculate the average of three numbers.
 
 ---
+
