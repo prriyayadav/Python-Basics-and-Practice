@@ -1,6 +1,6 @@
 # Python Basics
 
-Beginner-friendly Python notes covering syntax, variables, data types, input/output, type conversion, arithmetic operators, and basic programs.
+Python notes covering syntax, variables, data types, input/output, type conversion, arithmetic operators, and basic programs.
 
 ---
 
