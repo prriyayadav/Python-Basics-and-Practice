@@ -24,7 +24,7 @@ This repository is created as a learning resource to build a strong foundation i
 ## Repository Structure
 
 ```text
-Python-Basics-and-Practice/
+Python-Basics-and-Practice
 │
 ├──.gitignore
 │
