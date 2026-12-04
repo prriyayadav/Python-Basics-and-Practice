@@ -1,6 +1,6 @@
 # Python Conditional Statements
 
-Beginner-friendly Python notes covering conditional statements, decision-making, comparison operators, logical operators, nested conditions, and practical programs.
+Python notes covering conditional statements, decision-making, comparison operators, logical operators, nested conditions, and practical programs.
 
 ## 1. What are Conditional Statements?
 
