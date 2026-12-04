@@ -39,7 +39,7 @@ Python-Basics-and-Practice
 ├── 09_exception_handling.md
 ├── 10_file_handling.md
 ├── 11_object_oriented_programming.md
-├── 12_comprehensions_and_builtins.md
+├── 12_built_in_functions.md
 │
 ├── CONTRIBUTING.md
 ├── LICENSE
