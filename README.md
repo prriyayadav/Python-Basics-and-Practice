@@ -26,6 +26,8 @@ This repository is created as a learning resource to build a strong foundation i
 ```text
 Python-Basics-and-Practice/
 │
+├──.gitignore
+│
 ├── 01_python_basics.md
 ├── 02_conditional_statements.md
 ├── 03_loops.md
@@ -39,6 +41,7 @@ Python-Basics-and-Practice/
 ├── 11_object_oriented_programming.md
 ├── 12_comprehensions_and_builtins.md
 │
+├── CONTRIBUTING.md
 ├── LICENSE
 └── READ.me
 ```
