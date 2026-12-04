@@ -39,8 +39,8 @@ Python-Basics-and-Practice/
 ├── 11_object_oriented_programming.md
 ├── 12_comprehensions_and_builtins.md
 │
-├── README.md
-└── LICENSE
+├── LICENSE
+└── READ.me
 ```
 
 ## Learning Objectives
