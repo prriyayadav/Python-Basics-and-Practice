@@ -19,7 +19,7 @@ This repository is created as a learning resource to build a strong foundation i
 | 09  | Exception Handling           | Errors, exceptions, try, except, else, finally, raise                                             |   |
 | 10  | File Handling                | File modes, reading, writing, appending, CSV, JSON                                                |   |
 | 11  | Object-Oriented Programming  | Classes, objects, constructors, inheritance, encapsulation, polymorphism, abstraction             |   |
-| 12  | Comprehensions and Built-ins | List, dictionary, set comprehensions, map(), filter(), zip(), enumerate(), sorted(), any(), all() |   |
+| 12  | Built-in Functions           | List, dictionary, set comprehensions, map(), filter(), zip(), enumerate(), sorted(), any(), all() |   |
 
 ## Repository Structure
 
